@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subnet Calculator | حاسبة الشبكات الفرعية</title>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="../../index.html">← الرجوع للـ portfolio</a>
+  <h1>Subnet Calculator</h1>
+  <p class="lead">أدخل عنوان IPv4 مع الـ CIDR، وتحصل مباشرة على عنوان الشبكة، البث، المدى المتاح للأجهزة، والتمثيل الثنائي.</p>
+
+  <div class="bar">
+    <input id="ip" type="text" dir="ltr" value="192.168.1.10/24" placeholder="192.168.1.10/24" autocomplete="off" spellcheck="false" aria-label="عنوان IP مع CIDR">
+    <button id="go">احسب</button>
+  </div>
+  <p class="err" id="err" role="alert"></p>
+
+  <div id="out" hidden>
+    <dl class="grid" id="grid"></dl>
+    <h2>التمثيل الثنائي</h2>
+    <div class="bin" id="bin"></div>
+    <p class="legend"><span class="n">بتات الشبكة</span> <span class="h">بتات الأجهزة</span></p>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

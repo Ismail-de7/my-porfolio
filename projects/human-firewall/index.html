@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human Firewall | جدار الحماية البشري</title>
+<meta name="description" content="محاكاة تفاعلية تختبر مقاومتك للهندسة الاجتماعية على مواقع التواصل، مع تحليل نفسي لنقاط الضعف.">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="../../index.html">← الرجوع للـ portfolio</a>
+
+  <section id="intro">
+    <p class="kicker">Social Engineering Lab</p>
+    <h1>جدار الحماية البشري</h1>
+    <p class="lead">أقوى جدار ناري في العالم لا يوقف رسالة تقنعك بنفسك أن تفتح له الباب. في هذا الاختبار ستواجه 5 مواقف مستوحاة من الاحتيال الحقيقي على مواقع التواصل، ثم تكتشف أي محفّز نفسي يخترقك أسرع.</p>
+    <ul class="chips" aria-label="المحفزات النفسية المختبَرة">
+      <li>الخوف</li><li>الثقة</li><li>الطمع</li><li>السلطة</li><li>الاستعجال</li>
+    </ul>
+    <button class="cta" id="start">ابدأ الاختبار</button>
+    <p class="note">دقيقتان تقريبًا. كل شيء يعمل داخل متصفحك ولا تُرسل أي بيانات.</p>
+  </section>
+
+  <section id="play" hidden>
+    <div class="top"><span id="step"></span><div class="prog" id="prog"></div></div>
+    <div class="phone">
+      <div class="head">
+        <div class="ava" id="ava"></div>
+        <div><strong id="who"></strong><small id="app"></small></div>
+      </div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+    </div>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb" hidden aria-live="polite">
+      <strong id="verdict"></strong>
+      <p id="why"></p>
+      <p class="tipline" id="tip"></p>
+    </div>
+    <button class="cta" id="next" hidden></button>
+  </section>
+
+  <section id="end" hidden>
+    <p class="kicker">نتيجتك</p>
+    <div class="big"><span id="pct"></span><small>%</small></div>
+    <h2 id="level"></h2>
+    <svg id="radar" viewBox="0 0 400 330" role="img" aria-label="رسم رادار لمقاومتك لكل محفّز نفسي"></svg>
+    <ul class="scores" id="scores"></ul>
+    <div class="weak" id="weak"></div>
+    <div class="btns">
+      <button class="cta" id="again">أعد التحدي</button>
+      <button class="ghost" id="share">نسخ النتيجة</button>
+    </div>
+    <p class="note" id="copied" role="status"></p>
+    <p class="note">محاكاة تعليمية للتوعية. هدفها أن تتعرف على أساليب المحتالين لتحمي نفسك ومن حولك.</p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
