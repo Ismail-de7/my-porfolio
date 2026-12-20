@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>درارجة اسماعيل منصف | مطوّر ويب وباحث في الأمن والهندسة الاجتماعية</title>
+<meta name="description" content="Portfolio شخصي: تطوير مواقع عصرية، شبكات وحماية، وهندسة اجتماعية وسلوك الإنسان على مواقع التواصل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">DERARDJA ISMAIL MONCEF<span></span></a>
+    <nav aria-label="التنقل">
+      <a href="#about">من أنا</a>
+      <a href="#skills">المهارات</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>أبني مواقع عصرية، وأفهم كيف يفكّر الناس خلف الشاشة.</h1>
+        <p>أنا [اسمك]، طالب إعلام آلي في السنة الثالثة من الجزائر. أجمع بين تطوير الويب، الشبكات والحماية، وفهم سلوك الإنسان على مواقع التواصل الاجتماعي.</p>
+        <div class="btns">
+          <a class="btn main" href="#projects">شاهد أعمالي</a>
+          <a class="btn ghost" href="#contact">تواصل معي</a>
+        </div>
+      </div>
+
+      <div class="game" aria-live="polite">
+        <h3>تحدٍّ سريع: هل هذه الرسالة احتيال؟</h3>
+        <div class="msg" id="msg"></div>
+        <div class="choices">
+          <button id="bBad">احتيال</button>
+          <button id="bOk">رسالة حقيقية</button>
+        </div>
+        <div class="feedback" id="fb"></div>
+        <button class="next" id="next">الرسالة التالية</button>
+        <div class="score" id="score"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>من أنا</h2>
+        <p>عمري 20 سنة، أدرس الإعلام الآلي وأشتغل على مواقع سريعة وواضحة وسهلة الاستعمال. أحب فهم كيف تعمل الشبكات وكيف تُحمى الأنظمة، وأهتم أكثر بالجانب البشري: لماذا ينقر الناس على رابط مشبوه، وكيف تتشكّل الثقة والانتباه على مواقع التواصل.</p>
+      </div>
+      <ul class="facts">
+        <li>الجزائر<small>أدرس وأعمل عن بعد</small></li>
+        <li>الإعلام الآلي، السنة الثالثة<small>جامعي</small></li>
+        <li>الهندسة الاجتماعية وسلوك الإنسان<small>تخصّصي الرئيسي</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>ماذا أتقن</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>تطوير الويب</h3>
+          <ul><li>HTML و CSS حديثان</li><li>JavaScript</li><li>تصميم متجاوب لكل الشاشات</li><li>واجهات واضحة وسريعة</li></ul>
+        </div>
+        <div class="skill">
+          <h3>الشبكات والحماية</h3>
+          <ul><li>أساسيات الشبكات والبروتوكولات</li><li>أمن المعلومات</li><li>تحليل المخاطر</li><li>الوعي الأمني</li></ul>
+        </div>
+        <div class="skill">
+          <h3>الإنسان والمنصّات</h3>
+          <ul><li>الهندسة الاجتماعية</li><li>سلوك المستخدمين على مواقع التواصل</li><li>توعية ضد الاحتيال</li><li>تحليل المحتوى والتأثير</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>مشاريع مختارة</h2>
+      <!-- خليتها لليبروجي برك اتوله-->
+      <div class="proj">
+        <h3>اسم المشروع الأول</h3>
+        <p>جملتان تشرحان المشكلة التي حلّها المشروع وما كان دورك فيه.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <a href="#">عرض المشروع</a>
+      </div>
+      <div class="proj">
+        <h3>Subnet Calculator: حاسبة الشبكات الفرعية</h3>
+        <p>أداة ويب تحسب عنوان الشبكة والبث ومدى الأجهزة المتاحة انطلاقا من IPv4 و CIDR، وتعرض التمثيل الثنائي لتوضيح كيف تُقسَّم الشبكة. تشتغل كليا في المتصفح.</p>
+        <div class="tags"><span>Networking</span><span>IPv4</span><span>JavaScript</span></div>
+        <a href="projects/subnet-calculator/index.html">عرض المشروع</a>
+      </div>
+      <div class="proj">
+        <h3>Human Firewall: جدار الحماية البشري</h3>
+ <p>(!محاكاة تفاعلية تختبر مقاومة المستخدم للهندسة الاجتماعية عبر 5 مواقف من الاحتيال الحقيقي على مواقع التواصل، ثم تكشف أضعف محفّز نفسي عنده (خوف، ثقة، طمع، سلطة، استعجال) في رسم رادار, ( من اكثر الاعمال اللي اخذ لي وقت وجهد.</p>
+        <div class="tags"><span>Social Engineering</span><span>JavaScript</span><span>SVG</span></div>
+        <a href="projects/human-firewall/index.html">جرّب المشروع</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>لنشتغل معًا</h2>
+      <p>عندك مشروع موقع، أو فكرة توعية أمنية، أو تريد فقط التعارف؟ راسلني وأرد عليك في أقرب ,ابعت برك .</p>
+      <a class="mail" href="mailto:smailderardjaa@gmail.com"> smailderardjaa@gmail.com</a>
+      <div class="links">
+        <!-- بدّل كل href برابط حسابك الحقيقي، واحذف السطر لي ما تحتاجوش -->
+        <a href="https://github.com/Ismail-de7" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
+        <a href="https://www.instagram.com/smail_de7" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+        <a href="https://www.tiktok.com/@.ismail_016" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+        <a href="https://www.facebook.com/ismail.smail.680996" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+        <a href="https://t.me/smaiil_de7" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i><span>Telegram</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 DERARDJA ISMAIL MONCEF.| ALGERIA |.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
